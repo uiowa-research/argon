@@ -19,7 +19,7 @@ repo_url = "https://github.com/uiowa-research/argon"
 copyright = """
 Copyright &copy; 2026 The University of Iowa
 """
-
+    
 # Table of Contents
 
 nav = [
