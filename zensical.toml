@@ -66,7 +66,7 @@ nav = [
 			{ "Editors" = "workshops/Basic_Linux/editors/index.md" }
 		]},
 		{ "HPC Workshop Materials" = "workshops/Intro_HPC/index.md" },
-		{ "External References" = "workshops/External/index.md" }
+		{ "Extended References" = "workshops/External/index.md" }
    ]},
    { "SGE to SLURM" = "sge_slurm/index.md" },
    { "__Templates (temporary)" = "_temp/index.md"}

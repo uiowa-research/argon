@@ -1,4 +1,4 @@
-# External Learning Opportunity 
+# Extended Learning Opportunity 
 
 <div class="grid cards link-cards" markdown>
 
@@ -24,7 +24,7 @@
 
 <div class="grid cards link-cards" markdown>
 
--  :material-wifi:{ .lg .middle } [__MIT self CS educatioin__](https://missing.csail.mit.edu/)
+-  :material-wifi:{ .lg .middle } [__MIT self CS Education__](https://missing.csail.mit.edu/)
 
     This MIT course extra-material helps students learn essential computer science tools and techniques that are often overlooked in formal coursework.
 </div>
