@@ -30,7 +30,7 @@ In addition to the comprehensive [Argon wiki pages](https://uiowa.atlassian.net/
  
     ---
     
-    * The recurring maintenance is scheduled from **8 AM on November 12th until 8 AM on November 13th**. 
+    * <s>The recurring maintenance is scheduled from **8 AM on November 12th until 8 AM on November 13th**. </s>
 
 <!--
     * <s>The recurring maintenance is scheduled from **8 AM on August 12th until 8 AM on Augut 13th**.</s> 
@@ -59,7 +59,7 @@ In addition to the comprehensive [Argon wiki pages](https://uiowa.atlassian.net/
 
     ---
 
-    * Monthly open office hours is scheduled in November: **[Tuesday, Nov. 17th, 1-2:30pm](https://research.its.uiowa.edu/event/40113/0)**
+    * <s> Monthly open office hours is scheduled in November: **[Tuesday, Nov. 17th, 1-2:30pm](https://research.its.uiowa.edu/event/40113/0)** </s>
     * Topic is general questions about how to utilize Argon for your research. 
 
 <!--
